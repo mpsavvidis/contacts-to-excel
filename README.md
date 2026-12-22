@@ -3,8 +3,9 @@
 Ελαφριά Android εφαρμογή σε **Kotlin + Jetpack Compose** (αποχρώσεις **γαλάζιου & πράσινου**) που διαβάζει τις επαφές από το κινητό σου και τις εξάγει σε καλαίσθητο αρχείο **Excel (`.xlsx`)**.
 
 ## Λήψη έτοιμου APK
-- Από τα **Releases**: [Κατέβασε το `ContactsToExcel.apk` (v1.0.0)](https://github.com/mpsavvidis/contacts-to-excel/releases/latest)
-- Ή απευθείας από το repository: [`ContactsToExcel.apk`](./ContactsToExcel.apk) (`6.3 MB`, Android 7.0+ / API 24–35)
+- **Άμεση λήψη:** [Κατέβασε το `ContactsToExcel.apk` (v1.0.0)](https://github.com/mpsavvidis/contacts-to-excel/raw/main/ContactsToExcel.apk)
+- Από το repository: [`ContactsToExcel.apk`](./ContactsToExcel.apk) (`6.3 MB`, Android 7.0+ / API 24–35)
+- Σημειώσεις έκδοσης: [Release v1.0.0](https://github.com/mpsavvidis/contacts-to-excel/releases/tag/v1.0.0)
 
 > **Σημείωση:** Το APK είναι self-signed (debug key) για άμεση εγκατάσταση εκτός Google Play Store.  
 > SHA-256: `0c36ed333484dbfd458be2c76ff53ac0b6998e9d285b80f08252069d1b851002`
